@@ -16,19 +16,21 @@
 * tidyr
 * dplyr
 
-4. Scalability
+6. Function, debugging, and packaging
+* Making function
+* Debugging
+* Packaging
+
+4. Flow control, loop, and scalability
+* if / else
 * apply
 * for and purr
+* Parallel processing
+* ff package
 
 5. Time series
 * lubridate
 * xts
-
-6. Debugging, Packaging, and Reproducibility
-* Debugging
-* Packaging
-* Rmarkdown
-* Shiny
 
 [OHDSI Tool Ecosystem]
 1. Phenotyping in ATLAS
