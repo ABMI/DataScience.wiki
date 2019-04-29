@@ -27,5 +27,14 @@
 6. Debugging and Packaging
 
 [OHDSI Tool Ecosystem]
+1. Phenotyping in ATLAS
+
+2. SqlRender
+
+3. FeatureExtraction
+
+4. CohortMethod
+
+5. PatientLevelPrediction
 
 [Machine Learning]
