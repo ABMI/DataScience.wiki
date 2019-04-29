@@ -24,7 +24,11 @@
 * lubridate
 * xts
 
-6. Debugging and Packaging
+6. Debugging, Packaging, and Reproducibility
+* Debugging
+* Packaging
+* Rmarkdown
+* Shiny
 
 [OHDSI Tool Ecosystem]
 1. Phenotyping in ATLAS
